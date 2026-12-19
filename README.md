@@ -1,1 +1,3 @@
-# tds-ga6-chart-1797716502
+# TDS GA6 Chart Automation
+
+Automated agent to extract chart values and submit via GitHub and report.json.
