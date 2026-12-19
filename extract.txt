@@ -1,0 +1,1 @@
+Automated script using Playwright to fetch chart data and post to GitHub.
